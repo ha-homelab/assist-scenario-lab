@@ -38,7 +38,7 @@ jobs:
        !github.event.pull_request.draft &&
        (contains(github.event.pull_request.labels.*.name, 'auto-approve') ||
         contains(github.event.pull_request.labels.*.name, 'automerge')))
-    uses: victron-venus/venus-os-ci-toolkit/.github/workflows/auto-approve-reusable.yml@8b4c4f833d000c53f00ab426e598672c2fab339a # main
+    uses: victron-venus/venus-os-ci-toolkit/.github/workflows/auto-approve-reusable.yml@6340be591c49134cf3dbf4d00959ef54c6edb6eb # main
     with:
       pull-request-number: ${{ inputs.pull-request-number || '' }}
       expected-head: ${{ inputs.expected-head || '' }}
